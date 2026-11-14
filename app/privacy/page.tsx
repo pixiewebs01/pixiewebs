@@ -43,6 +43,11 @@ const SECTIONS: LegalSection[] = [
                     If you message us on WhatsApp, email us or call us, we receive what you choose to share, along
                     with your phone number or email address.
                 </p>
+                <p>
+                    <strong>Booking a call.</strong> When you book a call with us, we collect your name, phone number
+                    and email address. We use them to schedule the meeting on Google Calendar and to email you a
+                    confirmation.
+                </p>
             </>
         ),
     },
@@ -72,6 +77,7 @@ const SECTIONS: LegalSection[] = [
         body: (
             <ul>
                 <li>to reply to your enquiry and talk with you about your project</li>
+                <li>to schedule calls you book with us and email you a confirmation</li>
                 <li>to prepare proposals, quotes and, if we work together, to deliver and support your project</li>
                 <li>to understand how the website is used, so we can improve it</li>
                 <li>to keep the website secure and working properly</li>
@@ -94,7 +100,11 @@ const SECTIONS: LegalSection[] = [
                     <li>
                         <strong>Vercel</strong>, which hosts this website and provides its analytics.
                     </li>
-                    <li>our email provider, when you email us</li>
+                    <li>
+                        <strong>Google</strong>, when you book a call: the meeting and your details are kept in Google
+                        Calendar, under Google&rsquo;s own privacy policy.
+                    </li>
+                    <li>our email provider, when you email us, and to send call confirmations</li>
                 </ul>
                 <p>We may also share information if the law requires us to.</p>
             </>
@@ -182,7 +192,7 @@ export default function Privacy() {
             <LegalPage
                 title="Privacy"
                 em="Policy."
-                updated="9 November 2026"
+                updated="14 November 2026"
                 intro={
                     <p>
                         Your privacy matters to us. This page explains, in plain words, what information Pixie Webs
