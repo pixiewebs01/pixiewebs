@@ -56,7 +56,7 @@ export default function SideNav() {
                 aria-controls="side-nav"
                 aria-label={open ? "Close menu" : "Open menu"}
                 onClick={() => setOpen((o) => !o)}
-                className={`fixed top-4 right-4 z-[70] flex h-11 items-center gap-3 rounded-full pr-1.5 pl-5 text-[13px] font-semibold tracking-[0.12em] uppercase shadow-[0_10px_30px_rgba(12,12,13,0.18)] ring-1 transition-colors duration-300 ipad:top-8 ipad:right-12 desktop-sm:top-[37px] desktop-sm:right-25 ${
+                className={`fixed top-4 right-4 z-[70] flex h-11 items-center gap-3 rounded-full pr-1.5 pl-5 text-[13px] font-semibold tracking-[0.12em] uppercase shadow-[0_10px_30px_rgba(12,12,13,0.18)] ring-1 transition-colors duration-300 ipad:top-8 ipad:right-12 desktop-sm:top-[37px] desktop-sm:right-25 full-hd:right-[clamp(100px,5.2vw,150px)] full-hd:origin-right full-hd:scale-[var(--big)] ${
                     open ? "bg-white text-[#0c0c0d] ring-black/10" : "bg-[#0c0c0d] text-white ring-white/15"
                 }`}
             >

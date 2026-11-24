@@ -1,5 +1,5 @@
 {
-  "0": "OurWork.tsx",
+  "0": "WorksPage.tsx",
   "1": "package.json",
   "2": "compilerOptions",
   "3": "make-icons.py",
@@ -10,11 +10,18 @@
   "8": "AGENTS.md",
   "9": "CLAUDE.md",
   "10": "react",
-  "12": "WorksPage.tsx",
+  "11": "dependencies",
+  "12": "ScrollStroke.tsx",
   "13": "[slug]/page.tsx",
   "14": "WhyChooseUs.tsx",
+  "15": "text-roll.tsx",
   "16": "postcss.config.mjs",
   "17": "react",
+  "18": "@vercel/analytics",
+  "19": "scripts",
   "20": "globe.tsx",
-  "21": "README.md"
+  "21": "README.md",
+  "22": "react-dom@^19.3.1",
+  "23": "react-icons",
+  "24": "@tailwindcss/postcss@^4.3.4"
 }

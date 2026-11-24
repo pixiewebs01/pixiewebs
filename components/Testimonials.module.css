@@ -234,6 +234,47 @@
     }
 }
 
+/* phones: the deck takes the full width and the arrow moves underneath it,
+   so a quote reads in a few comfortable lines instead of a narrow column */
+@media (max-width: 600px) {
+    .stageRow {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 18px;
+    }
+
+    .next {
+        align-self: flex-start;
+    }
+
+    .card {
+        width: 90%;
+        padding: 22px 22px 20px;
+        border-radius: 22px;
+    }
+
+    .mark {
+        width: 28px;
+    }
+
+    .quote {
+        margin-top: 16px;
+        font-size: 17px;
+        line-height: 1.5;
+    }
+
+    .who {
+        margin-top: 20px;
+        padding-top: 16px;
+    }
+
+    .avatar {
+        width: 42px;
+        height: 42px;
+        font-size: 14px;
+    }
+}
+
 /* phones: no live background blur (the panels keep their translucent fill);
    it's costly on a phone's graphics chip and barely visible at this size */
 @media (max-width: 900px) {
