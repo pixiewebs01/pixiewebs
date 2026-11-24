@@ -719,3 +719,45 @@
         transform: scale(1.01);
     }
 }
+
+/* ── large desktop screens (iMacs): everything grows by --big ── */
+@media (min-width: 1920px) {
+    .title {
+        font-size: calc(6.6rem * var(--big));
+    }
+
+    .intro {
+        max-width: calc(640px * var(--big));
+        font-size: calc(1.45rem * var(--big));
+    }
+
+    .groupTitle {
+        font-size: calc(3.2rem * var(--big));
+    }
+
+    .groupLine {
+        font-size: calc(17px * var(--big));
+    }
+
+    .name {
+        font-size: calc(2rem * var(--big));
+    }
+
+    .blurb {
+        max-width: calc(520px * var(--big));
+        font-size: calc(16.5px * var(--big));
+    }
+
+    .ctaTitle {
+        font-size: calc(5.6rem * var(--big));
+    }
+
+    .ctaText {
+        max-width: calc(520px * var(--big));
+        font-size: calc(18px * var(--big));
+    }
+
+    .viewerName {
+        font-size: calc(2rem * var(--big));
+    }
+}

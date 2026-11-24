@@ -541,6 +541,11 @@
         display: none;
     }
 
+    /* clear air between the niche's name and the card under it */
+    .nicheHead {
+        padding-bottom: 24px;
+    }
+
     .nicheTitle {
         font-size: clamp(1.7rem, 7.4vw, 2.4rem);
     }
@@ -608,5 +613,41 @@
 @media (max-width: 900px) {
     .glow {
         display: none;
+    }
+}
+
+/* ── large desktop screens (iMacs): everything grows by --big (the card's own
+   size grows in OurWork.tsx) ── */
+@media (min-width: 1920px) {
+    .panel {
+        width: calc(420px * var(--big));
+    }
+
+    .nicheTitle {
+        font-size: calc(3.4rem * var(--big));
+    }
+
+    .nicheLine {
+        font-size: calc(16px * var(--big));
+    }
+
+    .name {
+        font-size: calc(2.6rem * var(--big));
+    }
+
+    .blurb {
+        font-size: calc(17px * var(--big));
+    }
+
+    .catRow {
+        font-size: calc(19px * var(--big));
+    }
+
+    .outroTitle {
+        font-size: calc(5rem * var(--big));
+    }
+
+    .outroText {
+        font-size: calc(18px * var(--big));
     }
 }

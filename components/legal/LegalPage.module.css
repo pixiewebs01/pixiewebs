@@ -252,3 +252,30 @@
 .text a:focus-visible {
     outline-color: #ffffff;
 }
+
+/* ── large desktop screens (iMacs): everything grows by --big ── */
+@media (min-width: 1920px) {
+    .layout {
+        grid-template-columns: calc(300px * var(--big)) minmax(0, calc(780px * var(--big)));
+    }
+
+    .title {
+        font-size: calc(6rem * var(--big));
+    }
+
+    .tocLink {
+        font-size: calc(14.5px * var(--big));
+    }
+
+    .intro {
+        font-size: calc(20px * var(--big));
+    }
+
+    .heading {
+        font-size: calc(1.6rem * var(--big));
+    }
+
+    .text {
+        font-size: calc(17px * var(--big));
+    }
+}

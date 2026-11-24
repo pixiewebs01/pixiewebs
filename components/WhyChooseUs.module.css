@@ -589,3 +589,71 @@
         backdrop-filter: none;
     }
 }
+
+/* ── large desktop screens (iMacs): everything grows by --big ── */
+@media (min-width: 1920px) {
+    .head,
+    .body {
+        max-width: calc(1400px * var(--big));
+    }
+
+    .body {
+        grid-template-columns: auto minmax(0, calc(660px * var(--big)));
+    }
+
+    .dial {
+        --d: min(calc(480px * var(--big)), 27vw, 52svh);
+    }
+
+    .title {
+        font-size: calc(5rem * var(--big));
+    }
+
+    .lede {
+        font-size: calc(19px * var(--big));
+    }
+
+    .num {
+        font-size: calc(14px * var(--big));
+    }
+
+    .labelText {
+        font-size: calc(16px * var(--big));
+    }
+
+    .labelIcon {
+        width: calc(28px * var(--big));
+        height: calc(28px * var(--big));
+    }
+
+    .card {
+        padding: calc(48px * var(--big));
+    }
+
+    .cardNum {
+        font-size: calc(26px * var(--big));
+    }
+
+    .cardIcon {
+        width: calc(60px * var(--big));
+        padding: calc(16px * var(--big));
+    }
+
+    .cardTitle {
+        font-size: calc(3.1rem * var(--big));
+    }
+
+    .cardBody {
+        font-size: calc(18px * var(--big));
+    }
+
+    .points {
+        gap: calc(12px * var(--big));
+    }
+
+    .points li {
+        height: calc(46px * var(--big));
+        padding: 0 calc(20px * var(--big)) 0 calc(16px * var(--big));
+        font-size: calc(15px * var(--big));
+    }
+}

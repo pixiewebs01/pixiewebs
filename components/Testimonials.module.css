@@ -244,3 +244,40 @@
         background: linear-gradient(140deg, #2c2c30, #222225 60%, #1e1e21);
     }
 }
+
+/* ── large desktop screens (iMacs): everything grows by --big ── */
+@media (min-width: 1920px) {
+    .inner {
+        max-width: calc(1400px * var(--big));
+    }
+
+    .title {
+        font-size: calc(5rem * var(--big));
+    }
+
+    .lede {
+        font-size: calc(19px * var(--big));
+    }
+
+    .next {
+        width: calc(64px * var(--big));
+        height: calc(64px * var(--big));
+    }
+
+    .card {
+        min-height: calc(420px * var(--big));
+        padding: calc(48px * var(--big));
+    }
+
+    .mark {
+        width: calc(46px * var(--big));
+    }
+
+    .cardNum {
+        font-size: calc(26px * var(--big));
+    }
+
+    .quote {
+        font-size: calc(27px * var(--big));
+    }
+}

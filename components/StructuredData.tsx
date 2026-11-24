@@ -1,5 +1,6 @@
 import { EMAIL, PHONES, SOCIALS } from "@/lib/contact"
 import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/site"
+import { AREA_SERVED, SERVICE_DETAILS, serviceHref } from "@/lib/services"
 
 /**
  * Structured data (schema.org JSON-LD) on every page, so search engines know
@@ -22,7 +23,7 @@ export default function StructuredData() {
                 email: EMAIL,
                 telephone: PHONES.map((p) => p.tel),
                 address: { "@type": "PostalAddress", addressRegion: "Kerala", addressCountry: "IN" },
-                areaServed: ["India", "United Arab Emirates", "Worldwide"],
+                areaServed: AREA_SERVED.map((name) => ({ "@type": "Country", name })),
                 sameAs: SOCIALS.map((s) => s.href),
                 contactPoint: PHONES.map((p) => ({
                     "@type": "ContactPoint",
@@ -43,13 +44,10 @@ export default function StructuredData() {
                 hasOfferCatalog: {
                     "@type": "OfferCatalog",
                     name: "Services",
-                    itemListElement: [
-                        "Website design & development",
-                        "E-commerce stores",
-                        "ERP & CRM systems",
-                        "Mobile apps",
-                        "SEO & ongoing support",
-                    ].map((name) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name } })),
+                    itemListElement: SERVICE_DETAILS.map((s) => ({
+                        "@type": "Offer",
+                        itemOffered: { "@type": "Service", "@id": `${SITE_URL}${serviceHref(s.slug)}#service`, name: s.name, url: `${SITE_URL}${serviceHref(s.slug)}` },
+                    })),
                 },
             },
             {

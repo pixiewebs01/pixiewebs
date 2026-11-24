@@ -214,3 +214,22 @@
         height: 52px;
     }
 }
+
+/* ── large desktop screens (iMacs): everything grows by --big ── */
+@media (min-width: 1920px) {
+    .card {
+        max-width: calc(1400px * var(--big));
+    }
+
+    .content {
+        padding: calc(72px * var(--big));
+    }
+
+    .title {
+        font-size: calc(3.9rem * var(--big));
+    }
+
+    .text {
+        font-size: calc(18.5px * var(--big));
+    }
+}

@@ -248,3 +248,19 @@
         align-items: flex-start;
     }
 }
+
+/* ── large desktop screens (iMacs): everything grows by --big ── */
+@media (min-width: 1920px) {
+    .top,
+    .rule {
+        max-width: calc(1400px * var(--big));
+    }
+
+    .tagline {
+        font-size: calc(16px * var(--big));
+    }
+
+    .link {
+        font-size: calc(17px * var(--big));
+    }
+}

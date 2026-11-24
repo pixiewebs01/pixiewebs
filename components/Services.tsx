@@ -16,6 +16,17 @@ type Service = {
     image: string
     /** where the photo's subject sits, as a fraction of its width */
     focus: number
+    /** the service's own page */
+    href: string
+}
+
+/** how each service reads in its "More about …" link */
+const MORE: Record<string, string> = {
+    Web: "websites",
+    "E-Commerce": "e-commerce",
+    "ERP & CRM": "ERP & CRM",
+    Mobile: "mobile apps",
+    Growth: "growth & support",
 }
 
 const SERVICES: Service[] = [
@@ -26,6 +37,7 @@ const SERVICES: Service[] = [
         body: "Modern, responsive websites and scalable web applications designed for performance and usability.",
         includes: ["Website Design", "Web Development", "UI/UX Design"],
         image: "/services/website.webp",
+        href: "/services/web-development",
         focus: 0.53,
     },
     {
@@ -35,6 +47,7 @@ const SERVICES: Service[] = [
         body: "Powerful online stores built to simplify shopping experiences and drive business growth.",
         includes: ["WooCommerce", "Shopify", "Custom E-Commerce"],
         image: "/services/ecommerce.webp",
+        href: "/services/ecommerce-development",
         focus: 0.52,
     },
     {
@@ -44,6 +57,7 @@ const SERVICES: Service[] = [
         body: "Custom business management systems that streamline operations, workflows and customer relationships.",
         includes: ["ERP", "CRM", "Business Automation", "Custom Management Systems"],
         image: "/services/erp.webp",
+        href: "/services/erp-crm-development",
         focus: 0.58,
     },
     {
@@ -53,6 +67,7 @@ const SERVICES: Service[] = [
         body: "Feature-rich mobile applications built for seamless experiences across Android and iOS.",
         includes: ["Android Apps", "iOS Apps", "Cross-platform Apps"],
         image: "/services/apps.webp",
+        href: "/services/mobile-app-development",
         focus: 0.525,
     },
     {
@@ -62,6 +77,7 @@ const SERVICES: Service[] = [
         body: "Improve online visibility, maintain performance and keep your digital platforms running smoothly.",
         includes: ["SEO Optimization", "Maintenance", "Technical Support"],
         image: "/services/digital-growth.webp",
+        href: "/services/digital-growth-support",
         focus: 0.63,
     },
 ]
@@ -328,6 +344,10 @@ export default function Services() {
                                         </li>
                                     ))}
                                 </ul>
+                                <a href={s.href} className={styles.more} style={{ ["--i" as string]: 3 }}>
+                                    More about {MORE[s.tag] ?? s.tag}
+                                    <Arrow />
+                                </a>
                             </div>
                         ))}
                     </div>

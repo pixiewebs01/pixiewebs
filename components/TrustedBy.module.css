@@ -205,3 +205,20 @@
         visibility: hidden;
     }
 }
+
+/* ── large desktop screens (iMacs): everything grows by --big ── */
+@media (min-width: 1920px) {
+    .inner {
+        max-width: calc(1320px * var(--big));
+    }
+
+    .heading {
+        font-size: calc(3rem * var(--big));
+    }
+
+    .slot {
+        width: calc(240px * var(--big));
+        height: calc(132px * var(--big));
+        font-size: calc(20px * var(--big));
+    }
+}

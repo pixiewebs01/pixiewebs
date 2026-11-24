@@ -572,3 +572,65 @@
         transition: none;
     }
 }
+
+/* ── large desktop screens (iMacs): everything grows by --big ── */
+@media (min-width: 1920px) {
+    .hero,
+    .story,
+    .section {
+        max-width: calc(1500px * var(--big));
+    }
+
+    .title {
+        font-size: calc(6.2rem * var(--big));
+    }
+
+    .lede {
+        font-size: calc(1.3rem * var(--big));
+    }
+
+    .globeWrap {
+        max-width: calc(640px * var(--big));
+    }
+
+    .storyText {
+        font-size: calc(3.6rem * var(--big));
+    }
+
+    .marquee {
+        font-size: calc(5.6rem * var(--big));
+    }
+
+    .sectionTitle {
+        font-size: calc(5rem * var(--big));
+    }
+
+    .valueTitle {
+        font-size: calc(1.7rem * var(--big));
+    }
+
+    .valueText {
+        font-size: calc(16px * var(--big));
+    }
+
+    .stepNum {
+        font-size: calc(24px * var(--big));
+    }
+
+    .stepTitle {
+        font-size: calc(2.4rem * var(--big));
+    }
+
+    .stepText {
+        font-size: calc(18px * var(--big));
+    }
+
+    .ctaTitle {
+        font-size: calc(5.6rem * var(--big));
+    }
+
+    .ctaText {
+        max-width: calc(520px * var(--big));
+        font-size: calc(18px * var(--big));
+    }
+}

@@ -614,3 +614,55 @@
         backdrop-filter: none;
     }
 }
+
+/* ── large desktop screens (iMacs): everything grows by --big ── */
+@media (min-width: 1920px) {
+    .inner {
+        max-width: calc(1400px * var(--big));
+    }
+
+    .title {
+        font-size: calc(5rem * var(--big));
+    }
+
+    .lede {
+        font-size: calc(19px * var(--big));
+    }
+
+    .contact {
+        max-width: calc(460px * var(--big));
+        padding: calc(38px * var(--big));
+    }
+
+    .contactTitle {
+        font-size: calc(26px * var(--big));
+    }
+
+    .contactText {
+        font-size: calc(16px * var(--big));
+    }
+
+    .tab {
+        height: calc(42px * var(--big));
+        padding: 0 calc(20px * var(--big));
+        font-size: calc(14.5px * var(--big));
+    }
+
+    .q {
+        grid-template-columns: calc(76px * var(--big)) minmax(0, 1fr) auto;
+        padding: calc(26px * var(--big));
+    }
+
+    .num {
+        font-size: calc(30px * var(--big));
+    }
+
+    .text {
+        font-size: calc(18.5px * var(--big));
+    }
+
+    .answer {
+        padding: 0 calc(26px * var(--big)) calc(32px * var(--big)) calc(26px * var(--big) + 76px * var(--big) + 12px);
+        font-size: calc(17px * var(--big));
+    }
+}

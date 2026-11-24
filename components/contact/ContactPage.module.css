@@ -462,3 +462,36 @@
         animation: none;
     }
 }
+
+/* ── large desktop screens (iMacs): everything grows by --big ── */
+@media (min-width: 1920px) {
+    .title {
+        font-size: calc(6.6rem * var(--big));
+    }
+
+    .reach {
+        font-size: calc(2rem * var(--big));
+    }
+
+    .input,
+    .label,
+    .legend {
+        font-size: calc(19px * var(--big));
+    }
+
+    .sentTitle {
+        font-size: calc(2.6rem * var(--big));
+    }
+
+    .sentText {
+        font-size: calc(17px * var(--big));
+    }
+
+    .globe {
+        max-width: calc(640px * var(--big));
+    }
+
+    .tickerItem {
+        font-size: calc(4.4rem * var(--big));
+    }
+}

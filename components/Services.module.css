@@ -246,6 +246,33 @@
     flex: none;
 }
 
+/* a link to the service's own page */
+.more {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: clamp(18px, 1.6vw, 28px);
+    padding-bottom: 3px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.35);
+    font-size: clamp(13.5px, 0.95vw, 16px);
+    font-weight: 600;
+    transition: border-color 0.25s ease;
+}
+
+.more svg {
+    width: 0.85em;
+    height: 0.85em;
+    transition: transform 0.25s ease;
+}
+
+.more:hover {
+    border-color: #ffffff;
+}
+
+.more:hover svg {
+    transform: translate(2px, -2px);
+}
+
 /* ── calls to action ── */
 
 .ctas {
@@ -726,4 +753,68 @@
     width: 1px;
     height: 1px;
     pointer-events: none;
+}
+
+/* ── large desktop screens (iMacs): everything grows by --big ── */
+@media (min-width: 1920px) {
+    .title {
+        font-size: calc(5.2rem * var(--big));
+    }
+
+    .body {
+        font-size: calc(21px * var(--big));
+    }
+
+    .includes {
+        gap: calc(16px * var(--big));
+    }
+
+    .includes li {
+        height: calc(50px * var(--big));
+        padding: 0 calc(22px * var(--big));
+        font-size: calc(15.5px * var(--big));
+    }
+
+    .more {
+        font-size: calc(16px * var(--big));
+    }
+
+    .pill {
+        height: calc(60px * var(--big));
+        padding: 0 7px 0 calc(28px * var(--big));
+        font-size: calc(17px * var(--big));
+    }
+
+    .pillIcon {
+        width: calc(46px * var(--big));
+    }
+
+    .watch {
+        font-size: calc(17px * var(--big));
+    }
+
+    .watchIcon {
+        width: calc(48px * var(--big));
+    }
+
+    .row {
+        grid-template-columns: calc(78px * var(--big)) minmax(0, 1fr) auto;
+        padding: calc(27px * var(--big)) calc(20px * var(--big));
+    }
+
+    .num {
+        font-size: calc(32px * var(--big));
+    }
+
+    .name {
+        font-size: calc(18px * var(--big));
+    }
+
+    .meter {
+        font-size: calc(14px * var(--big));
+    }
+
+    .track {
+        width: calc(142px * var(--big));
+    }
 }

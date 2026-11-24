@@ -26,6 +26,29 @@
     --gutter: clamp(20px, 6.4vw, 108px);
     /* one typeface across the whole site; Tailwind's font-sans resolves here too */
     --font-sans: var(--font-montserrat), system-ui, -apple-system, "Segoe UI", sans-serif;
+    /* how much bigger the layout runs on large desktop screens (iMacs, 4K
+       monitors). 1 up to 1919px, so laptops, tablets and phones are untouched;
+       the sections multiply their widths and type by it from 1920px up. */
+    --big: 1;
+}
+
+@media (min-width: 1920px) {
+    :root {
+        --big: 1.12;
+        --gutter: clamp(108px, 6vw, 200px);
+    }
+}
+
+@media (min-width: 2160px) {
+    :root {
+        --big: 1.26;
+    }
+}
+
+@media (min-width: 2400px) {
+    :root {
+        --big: 1.4;
+    }
 }
 
 /* The reset sits in the base layer, below Tailwind's utilities, so classes like

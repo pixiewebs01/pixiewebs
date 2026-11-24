@@ -23,7 +23,7 @@ const COLUMNS = [
         title: "Explore",
         links: [
             { label: "Home", href: "/#home" },
-            { label: "Services", href: "/#services" },
+            { label: "Services", href: "/services" },
             { label: "Why Us", href: "/#why" },
             { label: "Our Works", href: "/work" },
             { label: "About", href: "/about" },

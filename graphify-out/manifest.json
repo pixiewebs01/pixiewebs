@@ -72,15 +72,15 @@
     "semantic_hash": ""
   },
   "components/Services.tsx": {
-    "mtime": 1794223068.0120716,
-    "seen": 1794223175.5565975,
-    "ast_hash": "8ad441b96ba3ba1cca8f2423db5e708e",
+    "mtime": 1794306548.1770966,
+    "seen": 1794306580.8286443,
+    "ast_hash": "4000891a9838e51675d13a86290207c8",
     "semantic_hash": ""
   },
   "components/SideNav.tsx": {
-    "mtime": 1794209949.9048924,
-    "seen": 1794210015.2629783,
-    "ast_hash": "21835272de2f2d87df721ce281ff769b",
+    "mtime": 1794306293.515532,
+    "seen": 1794306580.8286443,
+    "ast_hash": "419b6e6672913efe5d00440fe444e367",
     "semantic_hash": ""
   },
   "components/TrustedBy.tsx": {
@@ -360,9 +360,9 @@
     "semantic_hash": ""
   },
   "components/Testimonials.tsx": {
-    "mtime": 1794223068.0120716,
-    "seen": 1794223175.5565975,
-    "ast_hash": "4c02d1496c10da2a0ed58b85fe853df1",
+    "mtime": 1794305970.0147126,
+    "seen": 1794306580.8286443,
+    "ast_hash": "44dda14854f6d81172a9486510e74b64",
     "semantic_hash": ""
   },
   "components/Faq.tsx": {
@@ -378,9 +378,9 @@
     "semantic_hash": ""
   },
   "components/Footer.tsx": {
-    "mtime": 1794210926.9136777,
-    "seen": 1794210957.9613583,
-    "ast_hash": "7a3d20976fd9444de0803c8a95d58ac5",
+    "mtime": 1794306293.515532,
+    "seen": 1794306580.8286443,
+    "ast_hash": "860480fb182d38de0f9e15fbe0029fd5",
     "semantic_hash": ""
   },
   "components/HalftoneWordmark.tsx": {
@@ -1068,9 +1068,9 @@
     "semantic_hash": ""
   },
   "app/sitemap.ts": {
-    "mtime": 1794209949.9774685,
-    "seen": 1794210015.2629783,
-    "ast_hash": "f3a1dd6c3debbde08988850ee8dd2852",
+    "mtime": 1794306293.515532,
+    "seen": 1794306580.8286443,
+    "ast_hash": "6908e70caf591af9bfa9003e562e7afd",
     "semantic_hash": ""
   },
   "assets/brand/make-icons.py": {
@@ -1494,9 +1494,9 @@
     "semantic_hash": ""
   },
   "components/StructuredData.tsx": {
-    "mtime": 1794211677.4687693,
-    "seen": 1794212352.9039173,
-    "ast_hash": "db9cec29b8e8dd33858b5c911b4f7f2c",
+    "mtime": 1794306293.515532,
+    "seen": 1794306580.8286443,
+    "ast_hash": "deca26eae1401c51a94aa4ed72b36e4b",
     "semantic_hash": ""
   },
   "next.config.ts": {
@@ -1851,6 +1851,60 @@
     "mtime": 1794225344.261052,
     "seen": 1794225370.781556,
     "ast_hash": "c569f371d138e6324eb743c6801b4321",
+    "semantic_hash": ""
+  },
+  "app/services/[slug]/page.tsx": {
+    "mtime": 1794306282.5778985,
+    "seen": 1794306580.8286443,
+    "ast_hash": "ca4d8d6428a1b77fc09e924904b57821",
+    "semantic_hash": ""
+  },
+  "app/services/page.tsx": {
+    "mtime": 1794306282.515531,
+    "seen": 1794306580.8286443,
+    "ast_hash": "06a39613d902658d665a5855431e0ce1",
+    "semantic_hash": ""
+  },
+  "components/services/ServiceDetailPage.tsx": {
+    "mtime": 1794306139.46781,
+    "seen": 1794306580.8286443,
+    "ast_hash": "5a3fc76e7198da2e009a33b64749ce12",
+    "semantic_hash": ""
+  },
+  "components/services/ServicesOverview.tsx": {
+    "mtime": 1794383867.774314,
+    "seen": 1794383992.6463625,
+    "ast_hash": "944af8b0f6242a2e33d41b5f9014b41c",
+    "semantic_hash": ""
+  },
+  "components/services/parts.tsx": {
+    "mtime": 1794306079.847603,
+    "seen": 1794306580.8286443,
+    "ast_hash": "f2f2c7597b0e6bddfd84363348fbb89a",
+    "semantic_hash": ""
+  },
+  "lib/serviceSchema.ts": {
+    "mtime": 1794306282.4331357,
+    "seen": 1794306580.8286443,
+    "ast_hash": "44c54c31956ad46e0c74d11826f7e993",
+    "semantic_hash": ""
+  },
+  "lib/services.ts": {
+    "mtime": 1794306055.4858577,
+    "seen": 1794306580.8286443,
+    "ast_hash": "f1273f745cd6c1b20fff9a87c3789955",
+    "semantic_hash": ""
+  },
+  "lib/testimonials.ts": {
+    "mtime": 1794305970.0167408,
+    "seen": 1794306580.829642,
+    "ast_hash": "aa10d6aaa39072ac17c37c272d5c3b06",
+    "semantic_hash": ""
+  },
+  "components/services/ServiceCarousel.tsx": {
+    "mtime": 1794384005.8895795,
+    "seen": 1794384135.1690502,
+    "ast_hash": "18c140c5e58138a4cd44939d82c572eb",
     "semantic_hash": ""
   },
   "package-lock.json": {

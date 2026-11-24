@@ -106,7 +106,9 @@ function measure(): Geo {
     const gy = (wallW / 2) * 1.28
     // the front card
     // on wide screens, small enough that the heading above and the thumbnails below still fit
-    const frontW = phone ? vw * 0.86 : Math.min(vw * 0.48, 780, Math.max(420, (vh - 330) * 2))
+    // on large screens (iMacs) the card's cap grows with the site's --big scale
+    const big = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--big")) || 1
+    const frontW = phone ? vw * 0.86 : Math.min(vw * 0.48, 780 * big, Math.max(420, (vh - 330) * 2))
 
     // phones: the niche's name, the card, its thumbnails and the work's details
     // stack as one group, centred on the screen with no gap between them
