@@ -374,7 +374,7 @@
 
 .places {
     display: grid;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: clamp(12px, 1.2vw, 18px);
     margin-top: clamp(36px, 4vw, 60px);
     list-style: none;
@@ -629,6 +629,12 @@
 .process .head {
     position: sticky;
     top: clamp(100px, 14vh, 160px);
+}
+
+/* ...and its heading sits above them, so it scrolls away with the section
+   rather than pinning over the steps */
+.process:has(.flow) .head {
+    position: static;
 }
 
 .steps {
@@ -1097,7 +1103,7 @@
 
 @media (max-width: 1100px) {
     .places {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
     .flow {

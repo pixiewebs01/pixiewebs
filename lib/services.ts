@@ -47,10 +47,10 @@ export type ServiceDetail = {
 }
 
 /** where Pixie Webs has clients, for copy and structured data */
-export const REGIONS = ["India", "Australia", "the UAE", "Saudi Arabia"]
-export const AREA_SERVED = ["India", "Australia", "United Arab Emirates", "Saudi Arabia"]
+export const REGIONS = ["India", "the UAE", "Saudi Arabia", "Oman", "the UK", "Australia"]
+export const AREA_SERVED = ["India", "United Arab Emirates", "Saudi Arabia", "Oman", "United Kingdom", "Australia"]
 
-const CLIENTS_IN = "India, Australia, UAE & Saudi Arabia"
+const CLIENTS_IN = "India, UAE, Saudi Arabia, Oman, UK & Australia"
 
 export const SERVICE_DETAILS: ServiceDetail[] = [
     // ── websites ──
@@ -61,7 +61,7 @@ export const SERVICE_DETAILS: ServiceDetail[] = [
         title: ["Website design &", "development in Kerala."],
         metaTitle: "Website Design & Development Company in Kerala | Pixie Webs",
         metaDescription:
-            "Custom, fast, mobile-friendly websites designed and built by Pixie Webs in Kerala, India. Most business websites go live in 2 to 4 weeks, for clients across India, Australia, the UAE and Saudi Arabia.",
+            "Custom, fast, mobile-friendly websites designed and built by Pixie Webs in Kerala, India. Most business websites go live in 2 to 4 weeks, for clients across India, the UAE, Saudi Arabia, Oman, the UK and Australia.",
         image: "/services/website.webp",
         focus: 0.53,
         summary: "Custom websites that load fast, work on every screen and turn visitors into enquiries.",
@@ -109,7 +109,7 @@ export const SERVICE_DETAILS: ServiceDetail[] = [
             },
             {
                 q: "Do you build websites for businesses outside Kerala?",
-                a: "Yes. Pixie Webs is based in Kerala and has built websites for businesses across India, Australia, the UAE and Saudi Arabia. We work remotely with calls, shared previews and regular updates, so location is never a barrier.",
+                a: "Yes. Pixie Webs is based in Kerala and has built websites for businesses across India, the UAE, Saudi Arabia, Oman, the UK and Australia. We work remotely with calls, shared previews and regular updates, so location is never a barrier.",
             },
             {
                 q: "Will my website rank on Google?",
@@ -131,7 +131,7 @@ export const SERVICE_DETAILS: ServiceDetail[] = [
         title: ["E-commerce website", "development in Kerala."],
         metaTitle: "E-Commerce Website Development in Kerala | Pixie Webs",
         metaDescription:
-            "Online stores built to sell, by Pixie Webs in Kerala: product catalogues, secure payments, shipping and inventory, on Shopify, WooCommerce or fully custom, for brands in India, Australia, the UAE and Saudi Arabia.",
+            "Online stores built to sell, by Pixie Webs in Kerala: product catalogues, secure payments, shipping and inventory, on Shopify, WooCommerce or fully custom, for brands in India, the UAE, Saudi Arabia, Oman, the UK and Australia.",
         image: "/services/ecommerce.webp",
         focus: 0.52,
         summary: "Online stores with smooth checkout, secure payments and an easy dashboard for orders and stock.",
@@ -175,7 +175,7 @@ export const SERVICE_DETAILS: ServiceDetail[] = [
             },
             {
                 q: "Can my store sell to customers in other countries?",
-                a: "Yes. Stores can show several currencies, take international payments and set shipping zones and rates by country. Pixie Webs has built for brands selling across India, Australia, the UAE and Saudi Arabia.",
+                a: "Yes. Stores can show several currencies, take international payments and set shipping zones and rates by country. Pixie Webs has built for brands selling across India, the UAE, Saudi Arabia, Oman, the UK and Australia.",
             },
             {
                 q: "Can I manage products, orders and stock myself?",
@@ -416,7 +416,7 @@ export const OVERVIEW_FAQS: QA[] = [
     },
     {
         q: "Do you work with clients outside India?",
-        a: "Yes. Pixie Webs is based in Kerala and works with businesses across India, Australia, the UAE and Saudi Arabia. Projects run remotely, with calls, shared previews and regular updates.",
+        a: "Yes. Pixie Webs is based in Kerala and works with businesses across India, the UAE, Saudi Arabia, Oman, the UK and Australia. Projects run remotely, with calls, shared previews and regular updates.",
     },
     {
         q: "How much do your services cost?",

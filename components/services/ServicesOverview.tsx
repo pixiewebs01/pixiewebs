@@ -10,9 +10,12 @@ import styles from "./ServicePages.module.css"
 const PLACES = [
     { name: "Kerala, India", note: "Home base" },
     { name: "Across India", note: "Clients nationwide" },
-    { name: "Australia", note: "Remote projects" },
-    { name: "UAE", note: "Remote projects" },
+    { name: "Dubai", note: "United Arab Emirates" },
+    { name: "Across the UAE", note: "Remote projects" },
     { name: "Saudi Arabia", note: "Remote projects" },
+    { name: "Oman", note: "Remote projects" },
+    { name: "United Kingdom", note: "Remote projects" },
+    { name: "Australia", note: "Remote projects" },
 ]
 
 const INDUSTRIES = [
@@ -133,7 +136,7 @@ export default function ServicesOverview() {
                     >
                         Pixie Webs is a digital studio in Kerala, India. We design and build websites, online stores,
                         ERP and CRM systems and mobile apps, then help them grow with SEO, marketing and support, for
-                        businesses across India, Australia, the UAE and Saudi Arabia.
+                        businesses across India, the UAE, Saudi Arabia, Oman, the UK and Australia.
                     </motion.p>
                 </div>
             </section>

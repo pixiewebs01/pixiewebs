@@ -396,14 +396,14 @@
     "semantic_hash": ""
   },
   "components/contact/ContactPage.tsx": {
-    "mtime": 1794212051.9942312,
-    "seen": 1794212352.9039173,
-    "ast_hash": "a1f325ac1fb384cc37654ae642b40557",
+    "mtime": 1795549083.1939905,
+    "seen": 1795549839.4567254,
+    "ast_hash": "d5f71b041ac7be64016b6a6e3a05794b",
     "semantic_hash": ""
   },
   "components/ui/globe.tsx": {
-    "mtime": 1794212220.192042,
-    "seen": 1794212352.9039173,
+    "mtime": 1795549083.4079678,
+    "seen": 1795549839.4567254,
     "ast_hash": "b5655ba659e8e52e0b382b515b179162",
     "semantic_hash": ""
   },
@@ -1860,9 +1860,9 @@
     "semantic_hash": ""
   },
   "app/services/page.tsx": {
-    "mtime": 1794306282.515531,
-    "seen": 1794306580.8286443,
-    "ast_hash": "06a39613d902658d665a5855431e0ce1",
+    "mtime": 1795548716.2750115,
+    "seen": 1795548821.3665514,
+    "ast_hash": "2cb6eded86921a6b90ec79c09baf8206",
     "semantic_hash": ""
   },
   "components/services/ServiceDetailPage.tsx": {
@@ -1872,9 +1872,9 @@
     "semantic_hash": ""
   },
   "components/services/ServicesOverview.tsx": {
-    "mtime": 1794384478.0497692,
-    "seen": 1795547010.8596938,
-    "ast_hash": "d6a76b26ea69726a6ae44fb78a7484dd",
+    "mtime": 1795679919.6592326,
+    "seen": 1795680086.1980002,
+    "ast_hash": "dc1392f6efe3be1ad08c87aa7f8c7263",
     "semantic_hash": ""
   },
   "components/services/parts.tsx": {
@@ -1890,15 +1890,213 @@
     "semantic_hash": ""
   },
   "lib/services.ts": {
-    "mtime": 1794306055.4858577,
-    "seen": 1794306580.8286443,
-    "ast_hash": "f1273f745cd6c1b20fff9a87c3789955",
+    "mtime": 1795548716.2583237,
+    "seen": 1795548821.3665514,
+    "ast_hash": "cba5ea3c255debf5e545fa39cf06081f",
     "semantic_hash": ""
   },
   "lib/testimonials.ts": {
     "mtime": 1794305970.0167408,
     "seen": 1794306580.829642,
     "ast_hash": "aa10d6aaa39072ac17c37c272d5c3b06",
+    "semantic_hash": ""
+  },
+  "public/services/arch/01.webp": {
+    "mtime": 1795551027.5302348,
+    "seen": 1795551469.616437,
+    "ast_hash": "a66cbf5faee5d213af40f93d591ca792",
+    "semantic_hash": ""
+  },
+  "public/services/arch/02.webp": {
+    "mtime": 1795551027.6903577,
+    "seen": 1795551469.616437,
+    "ast_hash": "da49064ea56d989016f5441a1b1645ba",
+    "semantic_hash": ""
+  },
+  "public/services/arch/03.webp": {
+    "mtime": 1795551027.8395944,
+    "seen": 1795551469.616437,
+    "ast_hash": "76d546341668cd2cdce3a4e8544ffb3c",
+    "semantic_hash": ""
+  },
+  "public/services/arch/04.webp": {
+    "mtime": 1795551028.0191627,
+    "seen": 1795551469.616437,
+    "ast_hash": "b716ec2186e49755a35258bdab206d7d",
+    "semantic_hash": ""
+  },
+  "public/services/arch/05.webp": {
+    "mtime": 1795551028.1940455,
+    "seen": 1795551469.616437,
+    "ast_hash": "538027c9c19ef7bc1c48952e20f8bac0",
+    "semantic_hash": ""
+  },
+  "public/services/arch/06.webp": {
+    "mtime": 1795551028.3834686,
+    "seen": 1795551469.616437,
+    "ast_hash": "be035ddf3fdf7bdfdc07d5788733927e",
+    "semantic_hash": ""
+  },
+  "public/services/arch/07.webp": {
+    "mtime": 1795551028.5402234,
+    "seen": 1795551469.616437,
+    "ast_hash": "a476b3a51b55bd416469075030f21af9",
+    "semantic_hash": ""
+  },
+  "public/services/arch/08.webp": {
+    "mtime": 1795551028.7844377,
+    "seen": 1795551469.616437,
+    "ast_hash": "1b936db4a0620c8b11f583c51fda0b6b",
+    "semantic_hash": ""
+  },
+  "public/services/arch/09.webp": {
+    "mtime": 1795551028.9786186,
+    "seen": 1795551469.616437,
+    "ast_hash": "fc483590f28a753309d10029c903447c",
+    "semantic_hash": ""
+  },
+  "public/services/arch/10.webp": {
+    "mtime": 1795551029.149332,
+    "seen": 1795551469.616437,
+    "ast_hash": "ec4e10812d8ce38a850951e9018a5ae4",
+    "semantic_hash": ""
+  },
+  "public/services/arch/11.webp": {
+    "mtime": 1795551029.3517952,
+    "seen": 1795551469.616437,
+    "ast_hash": "26fbb68e24406a35db3437dfa10c2e90",
+    "semantic_hash": ""
+  },
+  "public/services/arch/12.webp": {
+    "mtime": 1795551029.5066628,
+    "seen": 1795551469.616437,
+    "ast_hash": "d172d25bb115e6139d09b42d316f3bb5",
+    "semantic_hash": ""
+  },
+  "public/services/arch/13.webp": {
+    "mtime": 1795551029.6625211,
+    "seen": 1795551469.616437,
+    "ast_hash": "baf8334d1e1f87a7612cd16b7ccff5a3",
+    "semantic_hash": ""
+  },
+  "public/services/arch/14.webp": {
+    "mtime": 1795551029.826209,
+    "seen": 1795551469.616437,
+    "ast_hash": "38304d1fa2b3e7423b3bb5e499cac092",
+    "semantic_hash": ""
+  },
+  "public/services/arch/15.webp": {
+    "mtime": 1795551030.0174592,
+    "seen": 1795551469.616437,
+    "ast_hash": "cbd8314a045f467c64eb26438c507b81",
+    "semantic_hash": ""
+  },
+  "public/services/arch/16.webp": {
+    "mtime": 1795551030.22936,
+    "seen": 1795551469.616437,
+    "ast_hash": "0fb37e47d1e7b936222fdba377c1033c",
+    "semantic_hash": ""
+  },
+  "public/services/arch/17.webp": {
+    "mtime": 1795551030.4268818,
+    "seen": 1795551469.616437,
+    "ast_hash": "1cef0c0dadbc330bc021481169d2fdc1",
+    "semantic_hash": ""
+  },
+  "public/services/arch/18.webp": {
+    "mtime": 1795551030.6312733,
+    "seen": 1795551469.616437,
+    "ast_hash": "406b50df0906f63be05813714bca567c",
+    "semantic_hash": ""
+  },
+  "public/services/arch/19.webp": {
+    "mtime": 1795551030.8200374,
+    "seen": 1795551469.616437,
+    "ast_hash": "e70f9c4b0f45a9b2d2236795ad8b4bf0",
+    "semantic_hash": ""
+  },
+  "public/services/arch/20.webp": {
+    "mtime": 1795551030.9978487,
+    "seen": 1795551469.616437,
+    "ast_hash": "d0220c63d93eb24fd09b5a1c540783bd",
+    "semantic_hash": ""
+  },
+  "public/services/arch/21.webp": {
+    "mtime": 1795551031.235384,
+    "seen": 1795551469.616437,
+    "ast_hash": "f134143352d11dffa62bf2f31c6af791",
+    "semantic_hash": ""
+  },
+  "public/services/arch/22.webp": {
+    "mtime": 1795551031.4662414,
+    "seen": 1795551469.616437,
+    "ast_hash": "2f06cbb428d1bfd277bc7156138dffc6",
+    "semantic_hash": ""
+  },
+  "public/services/arch/23.webp": {
+    "mtime": 1795551031.6034644,
+    "seen": 1795551469.616437,
+    "ast_hash": "8a0692bb042b4261d6dea8276e8d5a41",
+    "semantic_hash": ""
+  },
+  "public/services/arch/24.webp": {
+    "mtime": 1795551031.777794,
+    "seen": 1795551469.616437,
+    "ast_hash": "f5d84c92d6c40bae3b871f00536cf30d",
+    "semantic_hash": ""
+  },
+  "public/services/arch/25.webp": {
+    "mtime": 1795551031.9851809,
+    "seen": 1795551469.6179898,
+    "ast_hash": "8823946a7f4b69bb534db723d6e18e26",
+    "semantic_hash": ""
+  },
+  "public/services/arch/26.webp": {
+    "mtime": 1795551032.1171093,
+    "seen": 1795551469.6179898,
+    "ast_hash": "0e6bc7d94d913abb44ed3eaf99d1b1da",
+    "semantic_hash": ""
+  },
+  "public/services/arch/27.webp": {
+    "mtime": 1795551032.2910273,
+    "seen": 1795551469.6179898,
+    "ast_hash": "796c7250e5819b5d2178fc1c93b20c74",
+    "semantic_hash": ""
+  },
+  "public/services/arch/28.webp": {
+    "mtime": 1795551032.4768834,
+    "seen": 1795551469.6179898,
+    "ast_hash": "08a0fa3d5595c3334c9b23efe981d9ae",
+    "semantic_hash": ""
+  },
+  "components/services/ServicesHero.tsx": {
+    "mtime": 1795679887.315642,
+    "seen": 1795680086.1980002,
+    "ast_hash": "f04611cbe1e176faed091c951056b9be",
+    "semantic_hash": ""
+  },
+  "public/services/hero services section/background removed hero service.png": {
+    "mtime": 1795679369.390244,
+    "seen": 1795680086.1980002,
+    "ast_hash": "30ef9ab6308d223bd8601aa64545cf77",
+    "semantic_hash": ""
+  },
+  "public/services/hero services section/hero service.png": {
+    "mtime": 1795679239.2328136,
+    "seen": 1795680086.1980002,
+    "ast_hash": "3b0f56c0d4bfd1762ab22a32a80ddcff",
+    "semantic_hash": ""
+  },
+  "public/services/hero/devices.webp": {
+    "mtime": 1795679770.299752,
+    "seen": 1795680086.1980002,
+    "ast_hash": "0db956f537fc9ec8bb8d73b0d1e5b9f8",
+    "semantic_hash": ""
+  },
+  "public/services/hero/room.webp": {
+    "mtime": 1795679832.1017835,
+    "seen": 1795680086.1980002,
+    "ast_hash": "330841dd747b9bb10d8d65a52a120e6f",
     "semantic_hash": ""
   },
   "package-lock.json": {

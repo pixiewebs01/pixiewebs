@@ -6,7 +6,7 @@ import { ldJson, overviewSchema } from "@/lib/serviceSchema"
 
 const title = "Services: Websites, E-Commerce, ERP & Apps in Kerala | Pixie Webs"
 const description =
-    "Website design, e-commerce stores, custom ERP & CRM, Android and iOS apps, and SEO & support, from Pixie Webs in Kerala, India, for businesses across India, Australia, the UAE and Saudi Arabia."
+    "Website design, e-commerce stores, custom ERP & CRM, Android and iOS apps, and SEO & support, from Pixie Webs in Kerala, India, for businesses across India, the UAE, Saudi Arabia, Oman, the UK and Australia."
 
 export const metadata: Metadata = {
     alternates: { canonical: "/services" },

@@ -291,7 +291,6 @@ export default function ContactPage() {
                     animate={{ opacity: 1, scale: 1 }}
                     transition={{ duration: 1.2, delay: 0.4, ease: EASE }}
                 >
-                    <p className={styles.tag}>Fig. 01 &mdash; Working with businesses, near and far</p>
                     <div className={styles.globe}>
                         <ContactGlobe />
                     </div>
